@@ -1,0 +1,12 @@
+{
+    "title" : "Apple iphone 15 (Green, 128GB)",
+    "price" : 79999,
+    "rating" : {"rate":4.6, "ratings":43000, "reviews":12000},
+    "offers" : [
+        "Bank Offer5% cashback on Flipkart Axis Bank Credit Card upto ₹4,000 per statement quarterT&C",
+        "Bank Offer5% cashback on Flipkart SBI Credit Card upto ₹4,000 per calendar quarterT&C",
+        "Bank Offer5% cashback on Axis Bank Flipkart Debit CardT&C",
+        "Special PriceGet extra ₹5000 off (price inclusive of cashback/coupon)T&C"
+    ],
+    "image" : "iphone-green.jpg"
+}
